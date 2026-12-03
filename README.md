@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I'm currently working on side projects to start my programming journey. 
+I'm currently a student and I recently started my programming journey. 
 
 **My Skills & Tools:**
 * **Frontend:** HTML, CSS and JavaScript
