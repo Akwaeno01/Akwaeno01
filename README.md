@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 I'm Akwaeno Udo
 
 <!--
 **Akwaeno01/Akwaeno01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm currently working on side projects to start my programming journey. 
+
+**My Skills & Tools:**
+* **Frontend:** HTML, CSS and JavaScript
+* **Scripting:** Python
+* **Tools:** VS Code
