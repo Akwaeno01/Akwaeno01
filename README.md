@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 I'm currently a student and I recently started my programming journey. 
 
-**My Skills & Tools:**
+**My Current Skills & Tools:**
 * **Frontend:** HTML, CSS and JavaScript
 * **Scripting:** Python
 * **Tools:** VS Code
